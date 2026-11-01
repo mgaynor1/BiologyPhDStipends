@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-10-01T16:30:31.407158+00:00",
+  "updated_at": "2026-11-01T16:05:40.897242+00:00",
   "rows": [
     {
       "label": "Wright State University - Biological Sciences",
@@ -28,7 +28,7 @@
     },
     {
       "label": "University of New Hampshire - Biological Sciences",
-      "mean": 5845.4,
+      "mean": 5545.0,
       "type": "positive"
     },
     {
@@ -47,11 +47,6 @@
       "type": "positive"
     },
     {
-      "label": "Kansas State University - Biology",
-      "mean": 3900.0,
-      "type": "positive"
-    },
-    {
       "label": "Syracuse University - Biology",
       "mean": 3057.6666666666665,
       "type": "positive"
@@ -59,6 +54,11 @@
     {
       "label": "University of Notre Dame - Biological Sciences",
       "mean": 2947.4,
+      "type": "positive"
+    },
+    {
+      "label": "Kansas State University - Biology",
+      "mean": 2633.3333333333335,
       "type": "positive"
     },
     {
@@ -137,11 +137,6 @@
       "type": "negative"
     },
     {
-      "label": "University of Central Florida - Biology",
-      "mean": -500.0,
-      "type": "negative"
-    },
-    {
       "label": "University of Colorado - Boulder - Ecology and Evolutionary Biology",
       "mean": -561.0,
       "type": "negative"
@@ -192,8 +187,13 @@
       "type": "negative"
     },
     {
-      "label": "Kent State University - Biological Sciences",
+      "label": "University of Central Florida - Biology",
       "mean": -2500.0,
+      "type": "negative"
+    },
+    {
+      "label": "Kent State University - Biological Sciences",
+      "mean": -2666.6666666666665,
       "type": "negative"
     },
     {
@@ -252,13 +252,13 @@
       "type": "negative"
     },
     {
-      "label": "Boston University - Biology",
-      "mean": -5086.0,
+      "label": "University of Oregon - Biology",
+      "mean": -5074.75,
       "type": "negative"
     },
     {
-      "label": "University of Oregon - Biology",
-      "mean": -5181.2,
+      "label": "Boston University - Biology",
+      "mean": -5086.0,
       "type": "negative"
     },
     {
