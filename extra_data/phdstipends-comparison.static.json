@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T07:00:57.567258+00:00",
+  "updated_at": "2027-01-01T17:34:33.701295+00:00",
   "rows": [
     {
       "label": "Wright State University - Biological Sciences",
@@ -202,11 +202,6 @@
       "type": "negative"
     },
     {
-      "label": "University of Oklahoma - Biology",
-      "mean": -3000.0,
-      "type": "negative"
-    },
-    {
       "label": "Northeastern University - Marine and Environmental Sciences",
       "mean": -3244.0,
       "type": "negative"
@@ -292,13 +287,13 @@
       "type": "negative"
     },
     {
-      "label": "Georgia Institute of Technology - Biology",
-      "mean": -6500.0,
+      "label": "Stanford University - Biology",
+      "mean": -6850.0,
       "type": "negative"
     },
     {
-      "label": "Stanford University - Biology",
-      "mean": -6850.0,
+      "label": "University of Oklahoma - Biology",
+      "mean": -7000.0,
       "type": "negative"
     },
     {
@@ -349,6 +344,11 @@
     {
       "label": "Harvard University - Organismic and Evolutionary Biology",
       "mean": -8718.666666666666,
+      "type": "negative"
+    },
+    {
+      "label": "Georgia Institute of Technology - Biology",
+      "mean": -9400.0,
       "type": "negative"
     },
     {
